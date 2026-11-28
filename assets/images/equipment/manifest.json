@@ -1,0 +1,274 @@
+{
+  "vtl-francis-runner-165mw": {
+    "image": "assets/images/equipment/vtl-francis-runner-165mw.jpg",
+    "original": "assets/images/equipment/original/vtl-francis-runner-165mw.jpeg",
+    "caption": "Machining of Francis Runner 165 MW on CNC VTL",
+    "source": "page 2",
+    "source_size": "1200x1600",
+    "flag": "ok"
+  },
+  "vtl-labyrinth-static": {
+    "image": "assets/images/equipment/vtl-labyrinth-static.jpg",
+    "original": "assets/images/equipment/original/vtl-labyrinth-static.jpeg",
+    "caption": "Manufacturing of top static / bottom static labyrinth",
+    "source": "page 2",
+    "source_size": "1468x810",
+    "flag": "ok"
+  },
+  "vtl-miv-seals": {
+    "image": "assets/images/equipment/vtl-miv-seals.jpg",
+    "original": "assets/images/equipment/original/vtl-miv-seals.jpeg",
+    "caption": "Manufacturing of MIV seals",
+    "source": "page 3",
+    "source_size": "4006x648",
+    "flag": "small-source"
+  },
+  "vtl-labyrinth": {
+    "image": "assets/images/equipment/vtl-labyrinth.jpg",
+    "original": "assets/images/equipment/original/vtl-labyrinth.jpeg",
+    "caption": "Manufacturing of labyrinth",
+    "source": "page 3",
+    "source_size": "1476x904",
+    "flag": "ok"
+  },
+  "vtl-top-cover-76mw": {
+    "image": "assets/images/equipment/vtl-top-cover-76mw.jpg",
+    "original": "assets/images/equipment/original/vtl-top-cover-76mw.jpeg",
+    "caption": "Machining of top cover of 76 MW turbine, diameter 4100 mm",
+    "source": "page 4",
+    "source_size": "1460x985",
+    "flag": "ok"
+  },
+  "boring-top-cover": {
+    "image": "assets/images/equipment/boring-top-cover.jpg",
+    "original": "assets/images/equipment/original/boring-top-cover.jpeg",
+    "caption": "Top cover machining on floor boring machine",
+    "source": "page 4",
+    "source_size": "1453x694",
+    "flag": "small-source"
+  },
+  "boring-bottom-pivot": {
+    "image": "assets/images/equipment/boring-bottom-pivot.jpg",
+    "original": "assets/images/equipment/original/boring-bottom-pivot.jpeg",
+    "caption": "Bottom cover / pivot ring machining on floor boring machine",
+    "source": "page 5",
+    "source_size": "1471x825",
+    "flag": "ok"
+  },
+  "furnace-runner-before": {
+    "image": "assets/images/equipment/furnace-runner-before.jpg",
+    "original": "assets/images/equipment/original/furnace-runner-before.jpeg",
+    "caption": "Francis runner before stress relieving",
+    "source": "page 6",
+    "source_size": "1404x855",
+    "flag": "ok"
+  },
+  "furnace-runner-after": {
+    "image": "assets/images/equipment/furnace-runner-after.jpg",
+    "original": "assets/images/equipment/original/furnace-runner-after.jpeg",
+    "caption": "Francis runner after stress relieving",
+    "source": "page 6",
+    "source_size": "1419x1015",
+    "flag": "ok"
+  },
+  "furnace-pelton-40mw": {
+    "image": "assets/images/equipment/furnace-pelton-40mw.jpg",
+    "original": "assets/images/equipment/original/furnace-pelton-40mw.jpeg",
+    "caption": "Pelton runner after stress relieving \u2014 40 MW",
+    "source": "page 7",
+    "source_size": "1600x1204",
+    "flag": "ok"
+  },
+  "workshop-eot-crane": {
+    "image": "assets/images/equipment/workshop-eot-crane.jpg",
+    "original": "assets/images/equipment/original/workshop-eot-crane.jpeg",
+    "caption": "Covered workshop 100 x 16 m with EOT crane",
+    "source": "page 7",
+    "source_size": "1398x432",
+    "flag": "small-source"
+  },
+  "workshop-eot-crane-2": {
+    "image": "assets/images/equipment/workshop-eot-crane-2.jpg",
+    "original": "assets/images/equipment/original/workshop-eot-crane-2.jpeg",
+    "caption": "Workshop EOT crane \u2014 50 ton main, 10 ton auxiliary hook",
+    "source": "page 7",
+    "source_size": "1398x431",
+    "flag": "small-source"
+  },
+  "plate-bending-machine": {
+    "image": "assets/images/equipment/plate-bending-machine.jpg",
+    "original": "assets/images/equipment/original/plate-bending-machine.jpeg",
+    "caption": "Plate bending machine \u2014 55 mm x 2500 mm",
+    "source": "page 8",
+    "source_size": "1200x1600",
+    "flag": "ok"
+  },
+  "plate-shaft-sleeves": {
+    "image": "assets/images/equipment/plate-shaft-sleeves.jpg",
+    "original": "assets/images/equipment/original/plate-shaft-sleeves.jpeg",
+    "caption": "Manufacturing of shaft sleeve / revolving sleeves",
+    "source": "page 8",
+    "source_size": "1885x1289",
+    "flag": "ok"
+  },
+  "plate-draft-tube-fab": {
+    "image": "assets/images/equipment/plate-draft-tube-fab.jpg",
+    "original": "assets/images/equipment/original/plate-draft-tube-fab.jpeg",
+    "caption": "Fabrication of draft tubes",
+    "source": "page 9",
+    "source_size": "1024x768",
+    "flag": "ok"
+  },
+  "hvof-room-coating": {
+    "image": "assets/images/equipment/hvof-room-coating.jpg",
+    "original": "assets/images/equipment/original/hvof-room-coating.jpeg",
+    "caption": "HP-HVOF coating room 6 x 6 x 5 m",
+    "source": "page 10",
+    "source_size": "1600x1204",
+    "flag": "ok"
+  },
+  "hvof-francis-robot": {
+    "image": "assets/images/equipment/hvof-francis-robot.jpg",
+    "original": "assets/images/equipment/original/hvof-francis-robot.jpeg",
+    "caption": "HP-HVOF coating on Francis runner with 6-axis robot",
+    "source": "page 12",
+    "source_size": "1406x850",
+    "flag": "ok"
+  },
+  "hd8000-robot-arm": {
+    "image": "assets/images/equipment/hd8000-robot-arm.jpg",
+    "original": "assets/images/equipment/original/hd8000-robot-arm.jpeg",
+    "caption": "6-axis manipulator robot for HP-HVOF coating",
+    "source": "page 12",
+    "source_size": "1406x850",
+    "flag": "ok"
+  },
+  "hd8000-coating-parts": {
+    "image": "assets/images/equipment/hd8000-coating-parts.jpg",
+    "original": "assets/images/equipment/original/hd8000-coating-parts.jpeg",
+    "caption": "HP-HVOF coating of turbine parts",
+    "source": "page 11",
+    "source_size": "3919x666",
+    "flag": "small-source"
+  },
+  "hd8000-control-panel": {
+    "image": "assets/images/equipment/hd8000-control-panel.jpg",
+    "original": "assets/images/equipment/original/hd8000-control-panel.jpeg",
+    "caption": "HD-8000 HP-HVOF coating machine control panel",
+    "source": "page 13",
+    "source_size": "2010x1082",
+    "flag": "ok"
+  },
+  "rotating-device": {
+    "image": "assets/images/equipment/rotating-device.jpg",
+    "original": "assets/images/equipment/original/rotating-device.jpeg",
+    "caption": "Special rotating device for coating of components",
+    "source": "page 13",
+    "source_size": "3979x657",
+    "flag": "small-source"
+  },
+  "lathe-kirloskar": {
+    "image": "assets/images/equipment/lathe-kirloskar.jpg",
+    "original": "assets/images/equipment/original/lathe-kirloskar.jpeg",
+    "caption": "Lathe machine Kirloskar \u2014 swing 500 mm, 1500 mm length",
+    "source": "page 14",
+    "source_size": "1933x1050",
+    "flag": "ok"
+  },
+  "lathe-matra": {
+    "image": "assets/images/equipment/lathe-matra.jpg",
+    "original": "assets/images/equipment/original/lathe-matra.jpeg",
+    "caption": "Lathe machine MATRA \u2014 swing 700 mm, 1500 mm length",
+    "source": "page 15",
+    "source_size": "1861x1018",
+    "flag": "ok"
+  },
+  "lathe-swaraj": {
+    "image": "assets/images/equipment/lathe-swaraj.jpg",
+    "original": "assets/images/equipment/original/lathe-swaraj.jpeg",
+    "caption": "Lathe machine Swaraj \u2014 swing 1200 mm, 5500 mm length",
+    "source": "page 15",
+    "source_size": "1894x1254",
+    "flag": "ok"
+  },
+  "lathe-heyligenstaedt": {
+    "image": "assets/images/equipment/lathe-heyligenstaedt.jpg",
+    "original": "assets/images/equipment/original/lathe-heyligenstaedt.jpeg",
+    "caption": "Lathe machine Heyligenstaedt Germany \u2014 swing 1500 mm, 6500 mm",
+    "source": "page 16",
+    "source_size": "1600x1204",
+    "flag": "ok"
+  },
+  "guide-vanes-dispatch": {
+    "image": "assets/images/equipment/guide-vanes-dispatch.jpg",
+    "original": "assets/images/equipment/original/guide-vanes-dispatch.jpeg",
+    "caption": "Guide vanes ready for dispatch \u2014 70 MW turbine",
+    "source": "page 16",
+    "source_size": "633x589",
+    "flag": "small-source"
+  },
+  "bearing-body-76mw": {
+    "image": "assets/images/equipment/bearing-body-76mw.jpg",
+    "original": "assets/images/equipment/original/bearing-body-76mw.jpeg",
+    "caption": "Bearing body of 76 MW turbine ready for dispatch",
+    "source": "page 17",
+    "source_size": "683x530",
+    "flag": "small-source"
+  },
+  "pelton-nozzles": {
+    "image": "assets/images/equipment/pelton-nozzles.jpg",
+    "original": "assets/images/equipment/original/pelton-nozzles.jpeg",
+    "caption": "Manufacturing of Pelton runner nozzles",
+    "source": "page 17",
+    "source_size": "664x823",
+    "flag": "small-source"
+  },
+  "cnc-cutting": {
+    "image": "assets/images/equipment/cnc-cutting.jpg",
+    "original": "assets/images/equipment/original/cnc-cutting.jpeg",
+    "caption": "CNC profile cutting machine \u2014 plasma 25 mm, oxy-fuel 200 mm",
+    "source": "page 18",
+    "source_size": "1600x1204",
+    "flag": "ok"
+  },
+  "balancing-francis-76mw": {
+    "image": "assets/images/equipment/balancing-francis-76mw.jpg",
+    "original": "assets/images/equipment/original/balancing-francis-76mw.jpeg",
+    "caption": "Static balancing of Francis runner 76 MW",
+    "source": "page 18",
+    "source_size": "2134x1215",
+    "flag": "ok"
+  },
+  "balancing-francis-2890": {
+    "image": "assets/images/equipment/balancing-francis-2890.jpg",
+    "original": "assets/images/equipment/original/balancing-francis-2890.jpeg",
+    "caption": "Static balancing of Francis runner \u2014 dia 2890 mm, 14 ton",
+    "source": "page 19",
+    "source_size": "1426x648",
+    "flag": "small-source"
+  },
+  "balancing-pelton-40mw": {
+    "image": "assets/images/equipment/balancing-pelton-40mw.jpg",
+    "original": "assets/images/equipment/original/balancing-pelton-40mw.jpeg",
+    "caption": "Static balancing of Pelton runner 40 MW \u2014 dia 2957, 21 buckets",
+    "source": "page 19",
+    "source_size": "1418x1092",
+    "flag": "ok"
+  },
+  "balancing-120mw": {
+    "image": "assets/images/equipment/balancing-120mw.jpg",
+    "original": "assets/images/equipment/original/balancing-120mw.jpeg",
+    "caption": "Static balancing setup \u2014 120 MW Francis runner, dia 3000 mm, 14.5 ton",
+    "source": "page 20",
+    "source_size": "1393x748",
+    "flag": "ok"
+  },
+  "runners-dispatch": {
+    "image": "assets/images/equipment/runners-dispatch.jpg",
+    "original": "assets/images/equipment/original/runners-dispatch.jpeg",
+    "caption": "Runners ready for dispatch",
+    "source": "page 20",
+    "source_size": "1415x790",
+    "flag": "ok"
+  }
+}
